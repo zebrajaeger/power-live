@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power Live</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="title">Power Live</div>
+    <div class="header-right">
+      <div class="timestamp" id="header-time">–</div>
+      <div class="status" id="status">Verbinden...</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card current">
+      <div class="label">Aktueller Verbrauch</div>
+      <div class="value" id="current-total">–</div>
+      <div class="phases" id="phase-values">
+        <span id="p-l1">L1: –</span>
+        <span id="p-l2">L2: –</span>
+        <span id="p-l3">L3: –</span>
+      </div>
+    </section>
+
+    <section class="card current">
+      <div class="label">Verbrauch heute</div>
+      <div class="value" id="energy-total">–</div>
+      <div class="phases" id="energy-phase-values">
+        <span id="e-l1">L1: –</span>
+        <span id="e-l2">L2: –</span>
+        <span id="e-l3">L3: –</span>
+      </div>
+    </section>
+
+    <section class="card chart">
+      <div class="chart-header">
+        <div class="label">Verlauf</div>
+        <div class="chart-controls">
+          <div class="range-controls" id="range-controls">
+            <button data-range="5m" class="active">5 Min</button>
+            <button data-range="1h">1 Std</button>
+            <button data-range="24h">24 Std (roll.)</button>
+            <button data-range="today">Heute ab 0:00</button>
+          </div>
+          <div class="series-controls" id="series-controls">
+            <button data-series="total" class="active">Summe</button>
+            <button data-series="l1">L1</button>
+            <button data-series="l2">L2</button>
+            <button data-series="l3">L3</button>
+          </div>
+        </div>
+      </div>
+      <canvas id="chart" width="800" height="320"></canvas>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="client.js"></script>
+</body>
+</html>

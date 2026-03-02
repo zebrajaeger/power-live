@@ -1,0 +1,12 @@
+services:
+  power-ui:
+    build: .
+    ports:
+      - "3133:3000"
+    environment:
+      - MQTT_HOST=192.168.178.2
+      - MQTT_PORT=1883
+      - MQTT_TOPIC=/power
+      - PORT=3000
+    volumes:
+      - ./data:/app/data

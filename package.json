@@ -1,0 +1,22 @@
+{
+  "name": "power-live",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "PATH=\"$PWD/.node/bin:$PATH\" node server.js",
+    "dev": "PATH=\"$PWD/.node/bin:$PATH\" browser-sync start --proxy 'localhost:3000' --files 'public/**/*' --no-ui --no-open",
+    "dev:server": "PATH=\"$PWD/.node/bin:$PATH\" nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "MQTT power viewer",
+  "dependencies": {
+    "chart.js": "^4.4.1",
+    "mqtt": "^5.15.0"
+  },
+  "devDependencies": {
+    "browser-sync": "^2.29.3",
+    "nodemon": "^3.0.3"
+  }
+}
